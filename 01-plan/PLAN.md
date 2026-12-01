@@ -123,5 +123,5 @@ The main change is a clear next-gravity indicator and first-round prompt. The we
 
 ## Project note
 
-This folder is prepared for the existing second repo, **[dinohauk/skyshift-slingshot](https://github.com/dinohauk/skyshift-slingshot)**. The repo README describes the same rotating-gravity slingshot concept. Add these files under `01-plan/` so the plan remains with the later studio work. No files have been published to GitHub yet.
+This plan is saved in `01-plan/` in the existing second repo, **[dinohauk/skyshift-slingshot](https://github.com/dinohauk/skyshift-slingshot)**, alongside the later studio work.
 
