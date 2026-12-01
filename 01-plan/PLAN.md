@@ -3,7 +3,7 @@
 **Orbit Kite Studio** Â· *Aim high. Shift the sky.*  
 **Game:** *Skyshift Slingshot* Â· **Genre:** one-screen physics puzzle Â· **First device:** desktop browser with mouse/pointer controls
 
-![Orbit Kite Studio and Skyshift Slingshot logo](skyshift-logo.png)
+![Orbit Kite Studio and Skyshift Slingshot logo](skyshift-logo.jpg)
 
 ## Studio identity: three directions, one choice
 
@@ -31,7 +31,7 @@ I chose Direction 1 and refined it with a compact sling/comet icon, a two-color 
 
 ### Storyboard: three connected moments
 
-![Three moments from Skyshift Slingshot](skyshift-storyboard.png)
+![Three moments from Skyshift Slingshot](skyshift-storyboard.jpg)
 
 | Moment | Action | Player choice | Result |
 |---|---|---|---|
