@@ -1,0 +1,18 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Skyshift Slingshot — STUDIO 04 Slides</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#0c1830;color:#fff;font:16px Arial,sans-serif;display:grid;place-items:center;min-height:100vh}.stage{width:min(96vw,1600px)}img{display:block;width:100%;aspect-ratio:16/9;object-fit:contain;background:#132b52}.controls{display:flex;justify-content:center;align-items:center;gap:20px;padding:12px}button{border:0;border-radius:8px;background:#ef6253;color:white;padding:10px 18px;font-weight:bold;cursor:pointer}button:disabled{opacity:.45;cursor:default}#count{min-width:56px;text-align:center}
+</style>
+<main class="stage">
+<img id="slide" src="slide-01.png" alt="Slide 1 of 6">
+<div class="controls"><button id="prev">Previous</button><span id="count">1 / 6</span><button id="next">Next</button><button id="full">Fullscreen</button></div>
+</main>
+<script>
+const slides=Array.from({length:6},(_,i)=>'slide-'+String(i+1).padStart(2,'0')+'.png');
+let current=0;
+function show(n){current=Math.max(0,Math.min(slides.length-1,n));const im=document.getElementById('slide');im.src=slides[current];im.alt='Slide '+(current+1)+' of '+slides.length;document.getElementById('count').textContent=(current+1)+' / '+slides.length;document.getElementById('prev').disabled=current===0;document.getElementById('next').disabled=current===slides.length-1;}
+document.getElementById('prev').onclick=()=>show(current-1);document.getElementById('next').onclick=()=>show(current+1);document.getElementById('full').onclick=()=>document.querySelector('.stage').requestFullscreen();document.addEventListener('keydown',e=>{if(e.key==='ArrowRight'||e.key===' '){show(current+1)}if(e.key==='ArrowLeft'){show(current-1)}});
+show(0);
+</script>
